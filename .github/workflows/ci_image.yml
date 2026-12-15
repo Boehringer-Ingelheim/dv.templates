@@ -11,7 +11,7 @@ on:
 env:
   # Central CI image for every repository that uses this workflow.
   # A repository can opt out by setting the `CI_IMAGE` variable.
-  DEFAULT_CI_IMAGE: ghcr.io/boehringer-ingelheim/r_4.6.0_cran_2026.05.31:latest
+  DEFAULT_CI_IMAGE: ghcr.io/boehringer-ingelheim/r_4.6.2_cran_2026.10.30:latest
 
 jobs:
   ci-image:
